@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | SHEIKH'S STORE</title>
+    <meta name="description" content="Contact SHEIKH'S STORE for premium fashion inquiries, customer support, and partnership opportunities">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="js/main.js" as="script">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-inner">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo.png" alt="SHEIKH'S STORE Logo" width="40" height="40">
+                    <span>SHEIKH'S STORE</span>
+                </a>
+                
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html" class="active">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header-icons">
+                    <a href="wishlist.html" class="icon-link" aria-label="Wishlist">
+                        <i class="far fa-heart"></i>
+                        <span class="icon-badge">0</span>
+                    </a>
+                    <a href="cart.html" class="icon-link" aria-label="Cart">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="icon-badge">0</span>
+                    </a>
+                    <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="contact-page">
+        <!-- Hero Banner -->
+        <section class="contact-hero">
+            <div class="container">
+                <h1>Contact SHEIKH'S STORE</h1>
+                <p>Our luxury concierge team is ready to assist you</p>
+            </div>
+        </section>
+
+        <!-- Contact Options -->
+        <section class="contact-options">
+            <div class="container">
+                <div class="option-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <h3>Phone Support</h3>
+                    <p>+971 4 123 4567</p>
+                    <p>Daily 9AM-10PM GST</p>
+                    <a href="tel:+97141234567" class="btn">Call Now</a>
+                </div>
+                
+                <div class="option-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email Us</h3>
+                    <p>concierge@sheikhsstore.com</p>
+                    <p>Response within 24 hours</p>
+                    <a href="mailto:concierge@sheikhsstore.com" class="btn">Email Now</a>
+                </div>
+                
+                <div class="option-card">
+                    <i class="fas fa-comments"></i>
+                    <h3>Live Chat</h3>
+                    <p>Available 24/7</p>
+                    <p>Instant connection</p>
+                    <button class="btn chat-btn">Start Chat</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form-section">
+            <div class="container">
+                <h2>Send Us a Message</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="order">Order Inquiry</option>
+                            <option value="product">Product Question</option>
+                            <option value="returns">Returns & Exchanges</option>
+                            <option value="wholesale">Wholesale Inquiry</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Store Locations -->
+        <section class="store-locations">
+            <div class="container">
+                <h2>Visit Our Boutiques</h2>
+                
+                <div class="location-cards">
+                    <div class="location-card">
+                        <img src="assets/images/dubai-mall-store.webp" alt="Dubai Mall Store" loading="lazy">
+                        <div class="location-info">
+                            <h3>Dubai Mall Boutique</h3>
+                            <p><i class="fas fa-map-marker-alt"></i> Level 2, Fashion Avenue, Dubai Mall</p>
+                            <p><i class="fas fa-phone"></i> +971 4 123 4567</p>
+                            <p><i class="fas fa-clock"></i> Sun-Wed: 10AM-10PM | Thu-Sat: 10AM-12AM</p>
+                            <a href="#" class="directions-btn">Get Directions</a>
+                        </div>
+                    </div>
+                    
+                    <div class="location-card">
+                        <img src="assets/images/moe-store.webp" alt="Mall of the Emirates Store" loading="lazy">
+                        <div class="location-info">
+                            <h3>Mall of the Emirates</h3>
+                            <p><i class="fas fa-map-marker-alt"></i> Level 1, Near Ski Dubai</p>
+                            <p><i class="fas fa-phone"></i> +971 4 234 5678</p>
+                            <p><i class="fas fa-clock"></i> Sun-Wed: 10AM-10PM | Thu-Sat: 10AM-12AM</p>
+                            <a href="#" class="directions-btn">Get Directions</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="SHEIKH'S STORE" loading="lazy">
+                        <span>SHEIKH'S STORE</span>
+                    </div>
+                    <p>Luxury fashion destination offering premium watches, apparel, and accessories.</p>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Customer Service</h3>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Luxury Avenue, Dubai</li>
+                        <li><i class="fas fa-phone-alt"></i> +971 4 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@sheikhsstore.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>

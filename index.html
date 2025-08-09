@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHEIKH'S STORE - Premium Fashion Destination</title>
+    <meta name="description" content="Discover luxury fashion at SHEIKH'S STORE. Shop premium watches, shoes, apparel and accessories.">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="js/main.js" as="script">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon (placeholder) -->
+    <link rel="icon" href="assets/images/logo.png" type="image/png">
+</head>
+<body>
+<header class="main-header">
+    <div class="container">
+        <div class="header-inner">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="SHEIKH'S STORE Logo">
+                <span>SHEIKH'S STORE</span>
+            </a>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="categories.html" class="nav-link">Categories</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Header Icons -->
+            <div class="header-icons">
+                <a href="wishlist.html" class="icon-link" aria-label="Wishlist">
+                    <i class="far fa-heart"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <a href="cart.html" class="icon-link" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+        <!-- Mobile Navigation Toggle -->
+        <div class="hamburger-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+    <div id="3d-logo-container">
+    <!-- Three.js will inject canvas here -->
+    <!-- Fallback image -->
+    <img src="assets/images/logo.png" alt="SHEIKH'S STORE" class="css-3d-fallback-img" style="display: none;">
+</div>
+    
+    <!-- Mobile Navigation -->
+    
+    <!-- Navigation Overlay -->
+    <div class="nav-overlay"></div>
+</header>
+    <main>
+        <!-- Content will go here -->
+         <!-- Hero Banner Section -->
+<section class="hero-banner">
+    <!-- Sliding Background Images -->
+    <div class="hero-slides">
+        <div class="slide active" style="background-image: url('assets/images/banners/banner1.jpg');"></div>
+        <div class="slide" style="background-image: url('assets/images/banners/banner2.jpg');"></div>
+        <div class="slide" style="background-image: url('assets/images/banners/banner3.jpg');"></div>
+    </div>
+    
+    <!-- Gradient Overlay -->
+    <div class="hero-overlay"></div>
+    
+    <!-- Hero Content -->
+    <div class="hero-content">
+        <div class="container">
+            <h1 class="hero-title">Elevate Your Style</h1>
+            <p class="hero-subtitle">Discover exclusive collections crafted for the modern connoisseur</p>
+            <div class="hero-buttons">
+                <a href="shop.html" class="btn btn-primary">Shop Now</a>
+                <a href="categories.html" class="btn btn-outline">Explore</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Slide Indicators -->
+    <div class="slide-indicators">
+        <span class="indicator active"></span>
+        <span class="indicator"></span>
+        <span class="indicator"></span>
+    </div>
+</section>
+    <!-- Featured Products Section -->
+   <!-- Featured Products Section -->
+<section class="featured-products">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Our <span class="text-gradient">Featured</span> Collection</h2>
+            <p class="section-subtitle">Curated selection of premium products</p>
+        </div>
+        
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-badge">New</div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/products/watch-1.jpg" alt="Royal Chrono Watch" loading="lazy">
+                    <div class="product-actions">
+                        <button class="action-btn wishlist-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="action-btn quick-view" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Royal Chrono Watch</h3>
+                    <div class="product-variants">
+                        <span class="color-option" style="background-color: #0f172a;"></span>
+                        <span class="color-option" style="background-color: #6a11cb;"></span>
+                        <span class="color-option" style="background-color: #2563eb;"></span>
+                        <span class="color-option">+7</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$349.99</span>
+                        <span class="original-price">$399.99</span>
+                    </div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="rating-count">(142)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-badge">-25%</div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/products/shoes-1.jpg" alt="Leather Oxford Shoes" loading="lazy">
+                    <div class="product-actions">
+                        <button class="action-btn wishlist-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="action-btn quick-view" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Leather Oxford Shoes</h3>
+                    <div class="product-variants">
+                        <span class="color-option" style="background-color: #1e293b;"></span>
+                        <span class="color-option" style="background-color: #78350f;"></span>
+                        <span class="color-option" style="background-color: #831843;"></span>
+                        <span class="color-option">+4</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$189.99</span>
+                        <span class="original-price">$249.99</span>
+                    </div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span class="rating-count">(87)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-badge">Bestseller</div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/products/bag-1.jpg" alt="Designer Leather Bag" loading="lazy">
+                    <div class="product-actions">
+                        <button class="action-btn wishlist-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="action-btn quick-view" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Designer Leather Bag</h3>
+                    <div class="product-variants">
+                        <span class="color-option" style="background-color: #111827;"></span>
+                        <span class="color-option" style="background-color: #7c2d12;"></span>
+                        <span class="color-option" style="background-color: #312e81;"></span>
+                        <span class="color-option">+5</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$279.99</span>
+                        <span class="original-price">$329.99</span>
+                    </div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span class="rating-count">(216)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-thumbnail">
+                    <img src="assets/images/products/sunglasses-1.jpg" alt="Aviator Sunglasses" loading="lazy">
+                    <div class="product-actions">
+                        <button class="action-btn wishlist-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="action-btn quick-view" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Aviator Sunglasses</h3>
+                    <div class="product-variants">
+                        <span class="color-option" style="background-color: #1e40af;"></span>
+                        <span class="color-option" style="background-color: #9d174d;"></span>
+                        <span class="color-option" style="background-color: #166534;"></span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$149.99</span>
+                    </div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="rating-count">(63)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 (New) -->
+            <div class="product-card">
+                <div class="product-badge">-15%</div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/products/headphones-1.jpg" alt="Wireless Noise-Cancelling Headphones" loading="lazy">
+                    <div class="product-actions">
+                        <button class="action-btn wishlist-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="action-btn quick-view" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Wireless Noise-Cancelling Headphones</h3>
+                    <div class="product-variants">
+                        <span class="color-option" style="background-color: #000000;"></span>
+                        <span class="color-option" style="background-color: #ffffff; border: 1px solid #e2e8f0;"></span>
+                        <span class="color-option" style="background-color: #b91c1c;"></span>
+                        <span class="color-option">+2</span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$199.99</span>
+                        <span class="original-price">$229.99</span>
+                    </div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span class="rating-count">(178)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6 (New) -->
+            <div class="product-card">
+                <div class="product-badge">Limited</div>
+                <div class="product-thumbnail">
+                    <img src="assets/images/products/perfume-1.jpg" alt="Luxury Eau de Parfum" loading="lazy">
+                    <div class="product-actions">
+                        <button class="action-btn wishlist-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <button class="action-btn quick-view" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                    </div>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Luxury Eau de Parfum</h3>
+                    <div class="product-variants">
+                        <span class="color-option" style="background-color: #f3e8ff;"></span>
+                        <span class="color-option" style="background-color: #fce7f3;"></span>
+                        <span class="color-option" style="background-color: #ecfccb;"></span>
+                    </div>
+                    <div class="product-price">
+                        <span class="current-price">$129.99</span>
+                        <span class="original-price">$159.99</span>
+                    </div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <span class="rating-count">(94)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="section-footer">
+            <a href="shop.html" class="btn btn-outline-dark">View All Products</a>
+        </div>
+    </div>
+</section>
+    <!-- Add this after the Featured Products section -->
+   
+<section class="category-showcase">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Shop by <span class="text-gradient">Category</span></h2>
+            <p class="section-subtitle">Explore our premium collections</p>
+        </div>
+        
+        <div class="categories-scroller">
+            <!-- Category 1: Watches -->
+            <div class="category-card">
+                <div class="category-icon">
+                    <img src="assets/images/categories/watches.jpg" alt="Watches" loading="lazy">
+                </div>
+                <h3 class="category-title">Luxury Watches</h3>
+                <p class="category-count">42 Products</p>
+                <a href="categories.html#watches" class="category-link" aria-label="Browse Watches"></a>
+            </div>
+            
+            <!-- Category 2: Shoes -->
+            <div class="category-card">
+                <div class="category-icon">
+                    <img src="assets/images/categories/shoes.jpg" alt="Shoes" loading="lazy">
+                </div>
+                <h3 class="category-title">Premium Shoes</h3>
+                <p class="category-count">36 Products</p>
+                <a href="categories.html#shoes" class="category-link" aria-label="Browse Shoes"></a>
+            </div>
+            
+            <!-- Category 3: Bags -->
+            <div class="category-card">
+                <div class="category-icon">
+                    <img src="assets/images/categories/bags.jpg" alt="Bags" loading="lazy">
+                </div>
+                <h3 class="category-title">Designer Bags</h3>
+                <p class="category-count">28 Products</p>
+                <a href="categories.html#bags" class="category-link" aria-label="Browse Bags"></a>
+            </div>
+            
+            <!-- Category 4: Apparel (Updated to use JPG) -->
+            <div class="category-card">
+                <div class="category-icon">
+                    <img src="assets/images/categories/apparel.jpg" alt="Apparel" loading="lazy">
+                </div>
+                <h3 class="category-title">Men's Apparel</h3>
+                <p class="category-count">54 Products</p>
+                <a href="categories.html#apparel" class="category-link" aria-label="Browse Apparel"></a>
+            </div>
+            
+            <!-- Category 5: Jewelry -->
+            <div class="category-card">
+                <div class="category-icon">
+                    <img src="assets/images/categories/jewelry.jpg" alt="Jewelry" loading="lazy">
+                </div>
+                <h3 class="category-title">Fine Jewelry</h3>
+                <p class="category-count">22 Products</p>
+                <a href="categories.html#jewelry" class="category-link" aria-label="Browse Jewelry"></a>
+            </div>
+            
+            <!-- Category 6: Eyewear -->
+            <div class="category-card">
+                <div class="category-icon">
+                    <img src="assets/images/categories/eyewear.jpg" alt="Eyewear" loading="lazy">
+                </div>
+                <h3 class="category-title">Luxury Eyewear</h3>
+                <p class="category-count">18 Products</p>
+                <a href="categories.html#eyewear" class="category-link" aria-label="Browse Eyewear"></a>
+            </div>
+        </div>
+        
+        <div class="scroller-controls">
+            <button class="scroller-btn prev-btn" aria-label="Previous categories">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="scroller-btn next-btn" aria-label="Next categories">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+</section>
+<!-- Add this after the Category Showcase section -->
+<section class="testimonials-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">What Our <span class="text-gradient">Customers Say</span></h2>
+            <p class="section-subtitle">Trusted by thousands worldwide</p>
+        </div>
+        
+        <div class="testimonials-container">
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card active">
+                <div class="testimonial-rating">
+                    <div class="stars" data-rating="4.5">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span class="rating-value">4.5/5</span>
+                </div>
+                <p class="testimonial-text">
+                    "The luxury watch I purchased exceeded all expectations. The craftsmanship is impeccable and the delivery was faster than promised. SHEIKH'S STORE is now my go-to for premium accessories."
+                </p>
+                <div class="testimonial-author">
+                    <img src="assets/images/testimonials/user1.jpg" alt="Ahmed K." class="author-avatar" loading="lazy">
+                    <div class="author-info">
+                        <h4 class="author-name">Ahmed K.</h4>
+                        <p class="author-title">Loyal Customer</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <div class="stars" data-rating="5">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <span class="rating-value">5/5</span>
+                </div>
+                <p class="testimonial-text">
+                    "Absolutely stunning leather bag! The quality is unmatched and the packaging felt luxurious. Customer service was exceptional when I had sizing questions."
+                </p>
+                <div class="testimonial-author">
+                    <img src="assets/images/testimonials/user2.jpg" alt="Sarah M." class="author-avatar" loading="lazy">
+                    <div class="author-info">
+                        <h4 class="author-name">Sarah M.</h4>
+                        <p class="author-title">Fashion Blogger</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <div class="stars" data-rating="4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <span class="rating-value">4/5</span>
+                </div>
+                <p class="testimonial-text">
+                    "The shoes are incredibly comfortable and stylish. Only reason for 4 stars is I wish there were more color options. Will definitely shop here again!"
+                </p>
+                <div class="testimonial-author">
+                    <img src="assets/images/testimonials/user3.jpg" alt="David R." class="author-avatar" loading="lazy">
+                    <div class="author-info">
+                        <h4 class="author-name">David R.</h4>
+                        <p class="author-title">Business Executive</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="testimonial-nav">
+            <button class="nav-dot active" data-index="0" aria-label="Show testimonial 1"></button>
+            <button class="nav-dot" data-index="1" aria-label="Show testimonial 2"></button>
+            <button class="nav-dot" data-index="2" aria-label="Show testimonial 3"></button>
+        </div>
+        
+        <div class="trust-badges">
+            <div class="trust-item">
+                <i class="fas fa-shield-alt"></i>
+                <span>Secure Payments</span>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-truck"></i>
+                <span>Free Shipping</span>
+            </div>
+            <div class="trust-item">
+                <i class="fas fa-undo"></i>
+                <span>30-Day Returns</span>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Add this after the Testimonials section -->
+<section class="newsletter-section">
+    <div class="container">
+        <div class="newsletter-container">
+            <div class="newsletter-content">
+                <h2 class="section-title">Join Our <span class="text-gradient">Newsletter</span></h2>
+                <p class="section-subtitle">Get 15% off your first order and exclusive access to new collections</p>
+                
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="input-group">
+                        <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-primary">
+                            Subscribe
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <div class="form-message"></div>
+                </form>
+                
+            
+            <div class="newsletter-image">
+                <img src="assets/images/newsletter.jpg" alt="Special Offer" loading="lazy">
+                <div class="offer-badge">
+                    <span>90% OFF</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+    </main>
+    <!-- Add this after the Newsletter section -->
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <!-- Column 1: About -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.png" alt="SHEIKH'S STORE" loading="lazy">
+                    <span>SHEIKH'S STORE</span>
+                </div>
+                <p class="footer-about">
+                    Luxury fashion destination offering premium watches, apparel, and accessories for the modern connoisseur.
+                </p>
+                <div class="payment-methods">
+                    <img src="assets/images/payments/visa.svg" alt="Visa" loading="lazy">
+                    <img src="assets/images/payments/mastercard.svg" alt="Mastercard" loading="lazy">
+                    <img src="assets/images/payments/paypal.svg" alt="PayPal" loading="lazy">
+                    <img src="assets/images/payments/apple-pay.svg" alt="Apple Pay" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Customer Service -->
+            <div class="footer-col">
+                <h3 class="footer-title">Customer Service</h3>
+                <ul class="footer-links">
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="shipping.html">Shipping Policy</a></li>
+                    <li><a href="returns.html">Returns & Exchanges</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="size-guide.html">Size Guide</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact Info -->
+            <div class="footer-col">
+                <h3 class="footer-title">Contact Us</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Luxury Avenue, Dubai, UAE</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+971501234567">+971 50 123 4567</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@sheikhsstore.com">info@sheikhsstore.com</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Fri: 9AM - 8PM<br>Sat-Sun: 10AM - 6PM</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                &copy; 2023 SHEIKH'S STORE. All rights reserved.
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+    
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+</body>
+</html>

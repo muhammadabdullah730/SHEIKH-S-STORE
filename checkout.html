@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | SHEIKH'S STORE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+    <!-- Header (Same as index.html) -->
+     <header class="main-header">
+    <div class="container">
+        <div class="header-inner">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="SHEIKH'S STORE Logo">
+                <span>SHEIKH'S STORE</span>
+            </a>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="categories.html" class="nav-link">Categories</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Header Icons -->
+            <div class="header-icons">
+                <a href="wishlist.html" class="icon-link" aria-label="Wishlist">
+                    <i class="far fa-heart"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <a href="cart.html" class="icon-link" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+        <!-- Mobile Navigation Toggle -->
+        <div class="hamburger-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+    
+    <!-- Mobile Navigation -->
+    
+    <!-- Navigation Overlay -->
+    <div class="nav-overlay"></div>
+</header>
+
+    <main class="checkout-main">
+        <!-- Progress Indicator -->
+        <div class="checkout-progress">
+            <div class="container">
+                <div class="progress-steps">
+                    <div class="step active" data-step="1">
+                        <div class="step-number">1</div>
+                        <div class="step-label">Shipping</div>
+                    </div>
+                    <div class="step" data-step="2">
+                        <div class="step-number">2</div>
+                        <div class="step-label">Payment</div>
+                    </div>
+                    <div class="step" data-step="3">
+                        <div class="step-number">3</div>
+                        <div class="step-label">Review</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="checkout-layout">
+                <!-- Checkout Form -->
+                <div class="checkout-form">
+                    <!-- Step 1: Shipping Information -->
+                    <form id="shippingForm" class="checkout-step active" data-step="1">
+                        <h2 class="step-title">Shipping Information</h2>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name*</label>
+                                <input type="text" id="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name*</label>
+                                <input type="text" id="lastName" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address*</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number*</label>
+                            <input type="tel" id="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="address">Street Address*</label>
+                            <input type="text" id="address" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="address2">Apartment, Suite, etc. (Optional)</label>
+                            <input type="text" id="address2">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="country">Country*</label>
+                                <select id="country" required>
+                                    <option value="">Select Country</option>
+                                    <option value="AE">United Arab Emirates</option>
+                                    <option value="SA">Saudi Arabia</option>
+                                    <option value="QA">Qatar</option>
+                                    <option value="KW">Kuwait</option>
+                                    <option value="OM">Oman</option>
+                                    <option value="BH">Bahrain</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="city">City*</label>
+                                <input type="text" id="city" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="state">State/Province*</label>
+                                <input type="text" id="state" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="zip">ZIP/Postal Code*</label>
+                                <input type="text" id="zip" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group shipping-method">
+                            <label>Shipping Method*</label>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="shipping" value="standard" checked>
+                                    <div class="radio-content">
+                                        <span class="radio-title">Standard Shipping</span>
+                                        <span class="radio-desc">3-5 business days</span>
+                                        <span class="radio-price">Free</span>
+                                    </div>
+                                </label>
+                                <label class="radio-option">
+                                    <input type="radio" name="shipping" value="express">
+                                    <div class="radio-content">
+                                        <span class="radio-title">Express Shipping</span>
+                                        <span class="radio-desc">1-2 business days</span>
+                                        <span class="radio-price">$15.00</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="step-actions">
+                            <button type="button" class="btn btn-outline back-btn" disabled>
+                                Back
+                            </button>
+                            <button type="button" class="btn btn-primary next-btn" data-next="2">
+                                Continue to Payment
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <!-- Step 2: Payment Information -->
+                    <form id="paymentForm" class="checkout-step" data-step="2">
+                        <h2 class="step-title">Payment Method</h2>
+                        
+                        <div class="payment-methods">
+                            <div class="payment-tabs">
+                                <button type="button" class="payment-tab active" data-method="credit">
+                                    <i class="far fa-credit-card"></i> Credit Card
+                                </button>
+                                <button type="button" class="payment-tab" data-method="paypal">
+                                    <i class="fab fa-paypal"></i> PayPal
+                                </button>
+                                <button type="button" class="payment-tab" data-method="applepay">
+                                    <i class="fab fa-apple-pay"></i> Apple Pay
+                                </button>
+                            </div>
+                            
+                            <div class="payment-content active" data-method="credit">
+                                <div class="form-group">
+                                    <label for="cardNumber">Card Number*</label>
+                                    <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" required>
+                                    <div class="card-icons">
+                                        <img src="assets/images/payments/visa.svg" alt="Visa">
+                                        <img src="assets/images/payments/mastercard.svg" alt="Mastercard">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="cardName">Name on Card*</label>
+                                    <input type="text" id="cardName" required>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="cardExpiry">Expiry Date*</label>
+                                        <input type="text" id="cardExpiry" placeholder="MM/YY" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="cardCvv">CVV*</label>
+                                        <input type="text" id="cardCvv" placeholder="123" required>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="payment-content" data-method="paypal">
+                                <div class="paypal-info">
+                                    <p>You will be redirected to PayPal to complete your payment securely.</p>
+                                    <img src="assets/images/payments/paypal-full.svg" alt="PayPal" class="paypal-logo">
+                                </div>
+                            </div>
+                            
+                            <div class="payment-content" data-method="applepay">
+                                <div class="applepay-info">
+                                    <p>Complete your purchase quickly and securely with Apple Pay.</p>
+                                    <button type="button" class="apple-pay-btn">
+                                        <i class="fab fa-apple-pay"></i> Pay with Apple Pay
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group save-card">
+                            <label class="checkbox-option">
+                                <input type="checkbox" id="saveCard">
+                                <span class="checkmark"></span>
+                                Save this card for future purchases
+                            </label>
+                        </div>
+                        
+                        <div class="step-actions">
+                            <button type="button" class="btn btn-outline back-btn" data-prev="1">
+                                Back
+                            </button>
+                            <button type="button" class="btn btn-primary next-btn" data-next="3">
+                                Review Order
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <!-- Step 3: Order Review -->
+                    <div id="reviewOrder" class="checkout-step" data-step="3">
+                        <h2 class="step-title">Review Your Order</h2>
+                        
+                        <div class="order-summary">
+                            <div class="summary-section shipping-summary">
+                                <h3>Shipping Information</h3>
+                                <div class="summary-content">
+                                    <p id="reviewShippingName">Ahmed Al-Farsi</p>
+                                    <p id="reviewShippingAddress">123 Luxury Tower, Dubai Marina, Dubai, UAE</p>
+                                    <p id="reviewShippingContact">ahmed@example.com | +971 50 123 4567</p>
+                                    <p id="reviewShippingMethod">Standard Shipping (Free)</p>
+                                </div>
+                                <button type="button" class="edit-btn" data-edit="1">Edit</button>
+                            </div>
+                            
+                            <div class="summary-section payment-summary">
+                                <h3>Payment Method</h3>
+                                <div class="summary-content">
+                                    <p id="reviewPaymentMethod">Visa ending in 4242</p>
+                                    <p id="reviewBillingAddress">Same as shipping address</p>
+                                </div>
+                                <button type="button" class="edit-btn" data-edit="2">Edit</button>
+                            </div>
+                            
+                            <div class="summary-section order-items">
+                                <h3>Order Items</h3>
+                                <div class="order-products">
+                                    <!-- Cart items will be populated here -->
+                                </div>
+                            </div>
+                            
+                            <div class="summary-section order-totals">
+                                <div class="totals-row">
+                                    <span>Subtotal</span>
+                                    <span id="reviewSubtotal">$539.98</span>
+                                </div>
+                                <div class="totals-row">
+                                    <span>Shipping</span>
+                                    <span id="reviewShipping">Free</span>
+                                </div>
+                                <div class="totals-row">
+                                    <span>Tax</span>
+                                    <span id="reviewTax">$43.20</span>
+                                </div>
+                                <div class="totals-row total">
+                                    <span>Total</span>
+                                    <span id="reviewTotal">$583.18</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group terms">
+                            <label class="checkbox-option">
+                                <input type="checkbox" id="agreeTerms" required>
+                                <span class="checkmark"></span>
+                                I agree to the <a href="terms.html">Terms of Service</a> and <a href="privacy.html">Privacy Policy</a>*
+                            </label>
+                        </div>
+                        
+                        <div class="step-actions">
+                            <button type="button" class="btn btn-outline back-btn" data-prev="2">
+                                Back
+                            </button>
+                            <button type="submit" class="btn btn-primary place-order">
+                                Place Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Order Summary Sidebar -->
+                <aside class="order-summary">
+                    <h2 class="summary-title">Order Summary</h2>
+                    
+                    <div class="order-products">
+                        <!-- Products will be populated here -->
+                    </div>
+                    
+                    <div class="summary-totals">
+                        <div class="totals-row">
+                            <span>Subtotal</span>
+                            <span>$539.98</span>
+                        </div>
+                        <div class="totals-row">
+                            <span>Shipping</span>
+                            <span>Free</span>
+                        </div>
+                        <div class="totals-row">
+                            <span>Tax</span>
+                            <span>$43.20</span>
+                        </div>
+                        <div class="totals-row total">
+                            <span>Total</span>
+                            <span>$583.18</span>
+                        </div>
+                    </div>
+                    
+                    <div class="secure-checkout">
+                        <i class="fas fa-lock"></i>
+                        <span>Secure SSL Checkout</span>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Add this after the Newsletter section -->
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <!-- Column 1: About -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.png" alt="SHEIKH'S STORE" loading="lazy">
+                    <span>SHEIKH'S STORE</span>
+                </div>
+                <p class="footer-about">
+                    Luxury fashion destination offering premium watches, apparel, and accessories for the modern connoisseur.
+                </p>
+                <div class="payment-methods">
+                    <img src="assets/images/payments/visa.svg" alt="Visa" loading="lazy">
+                    <img src="assets/images/payments/mastercard.svg" alt="Mastercard" loading="lazy">
+                    <img src="assets/images/payments/paypal.svg" alt="PayPal" loading="lazy">
+                    <img src="assets/images/payments/apple-pay.svg" alt="Apple Pay" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Customer Service -->
+            <div class="footer-col">
+                <h3 class="footer-title">Customer Service</h3>
+                <ul class="footer-links">
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="shipping.html">Shipping Policy</a></li>
+                    <li><a href="returns.html">Returns & Exchanges</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="size-guide.html">Size Guide</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact Info -->
+            <div class="footer-col">
+                <h3 class="footer-title">Contact Us</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Luxury Avenue, Dubai, UAE</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+971501234567">+971 50 123 4567</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@sheikhsstore.com">info@sheikhsstore.com</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Fri: 9AM - 8PM<br>Sat-Sun: 10AM - 6PM</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                &copy; 2023 SHEIKH'S STORE. All rights reserved.
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+</footer><!-- Footer (Same as index.html) -->
+    
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/checkout.js"></script>
+</body>
+</html>

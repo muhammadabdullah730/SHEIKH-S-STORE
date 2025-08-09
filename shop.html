@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | SHEIKH'S STORE</title>
+    <meta name="description" content="Browse our premium collection at SHEIKH'S STORE">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/logo.png" type="image/png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-inner">
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <img src="assets/images/logo.png" alt="SHEIKH'S STORE Logo">
+                    <span>SHEIKH'S STORE</span>
+                </a>
+                
+                <!-- Main Navigation -->
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="shop.html" class="nav-link active">Shop</a></li>
+                        <li><a href="categories.html" class="nav-link">Categories</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Header Icons -->
+                <div class="header-icons">
+                    <a href="wishlist.html" class="icon-link" aria-label="Wishlist">
+                        <i class="far fa-heart"></i>
+                        <span class="icon-badge">0</span>
+                    </a>
+                    <a href="cart.html" class="icon-link" aria-label="Cart">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="icon-badge">0</span>
+                    </a>
+                    <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav">
+        <div class="mobile-nav-header">
+            <a href="index.html" class="mobile-logo">
+                <img src="assets/images/logo.png" alt="SHEIKH'S STORE">
+            </a>
+            <button class="mobile-nav-close"><i class="fas fa-times"></i></button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html" class="active">Shop</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+    </div>
+    <div class="mobile-nav-overlay"></div>
+
+    <!-- Shop Hero Section -->
+    <section class="shop-hero">
+        <div class="container">
+            <div class="shop-hero-content">
+                <h1 class="shop-hero-title">Our Collection</h1>
+                <p class="shop-hero-subtitle">Premium products for the discerning customer</p>
+                <div class="breadcrumbs">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <a href="shop.html">Shop</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Content -->
+    <main class="shop-main">
+        <div class="container">
+            <!-- Shop Controls -->
+            <div class="shop-controls">
+                <div class="filter-toggle">
+                    <button id="filter-toggle-btn"><i class="fas fa-filter"></i> Filters</button>
+                    <span class="filter-count">0</span>
+                </div>
+                <div class="sort-options">
+                    <label for="sort-by">Sort by:</label>
+                    <select id="sort-by">
+                        <option value="default">Default</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="name-asc">Name: A to Z</option>
+                        <option value="name-desc">Name: Z to A</option>
+                        <option value="newest">Newest First</option>
+                        <option value="popular">Most Popular</option>
+                    </select>
+                </div>
+            </div>
+            
+            <!-- Shop Grid -->
+            <div class="shop-grid">
+                <!-- Filters Sidebar -->
+                <aside class="filters-sidebar" id="filters-sidebar">
+                    <div class="sidebar-header">
+                        <h3>Filters</h3>
+                        <button class="close-filters" id="close-filters"><i class="fas fa-times"></i></button>
+                    </div>
+                    
+                    <!-- Categories Filter -->
+                    <div class="filter-group">
+                        <h4 class="filter-title">Categories</h4>
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="shoes">
+                                <span class="checkmark"></span>
+                                Shoes
+                                <span class="item-count">(24)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="watches">
+                                <span class="checkmark"></span>
+                                Watches
+                                <span class="item-count">(18)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="bags">
+                                <span class="checkmark"></span>
+                                Bags
+                                <span class="item-count">(12)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="clothing">
+                                <span class="checkmark"></span>
+                                Clothing
+                                <span class="item-count">(36)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="accessories">
+                                <span class="checkmark"></span>
+                                Accessories
+                                <span class="item-count">(15)</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Price Filter -->
+                    <div class="filter-group">
+                        <h4 class="filter-title">Price Range</h4>
+                        <div class="price-range-slider">
+                            <div class="range-values">
+                                <span id="min-price">$50</span>
+                                <span id="max-price">$500</span>
+                            </div>
+                            <div class="slider-container">
+                                <input type="range" min="50" max="500" value="50" class="slider" id="price-min">
+                                <input type="range" min="50" max="500" value="500" class="slider" id="price-max">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Color Filter -->
+                    <div class="filter-group">
+                        <h4 class="filter-title">Colors</h4>
+                        <div class="color-options">
+                            <label class="color-option" data-color="black">
+                                <input type="checkbox" name="color" value="black">
+                                <span class="color-checkbox" style="background-color: #000;"></span>
+                                Black
+                            </label>
+                            <label class="color-option" data-color="white">
+                                <input type="checkbox" name="color" value="white">
+                                <span class="color-checkbox" style="background-color: #fff; border: 1px solid #eee;"></span>
+                                White
+                            </label>
+                            <label class="color-option" data-color="blue">
+                                <input type="checkbox" name="color" value="blue">
+                                <span class="color-checkbox" style="background-color: #3498db;"></span>
+                                Blue
+                            </label>
+                            <label class="color-option" data-color="red">
+                                <input type="checkbox" name="color" value="red">
+                                <span class="color-checkbox" style="background-color: #e74c3c;"></span>
+                                Red
+                            </label>
+                            <label class="color-option" data-color="green">
+                                <input type="checkbox" name="color" value="green">
+                                <span class="color-checkbox" style="background-color: #2ecc71;"></span>
+                                Green
+                            </label>
+                            <label class="color-option" data-color="brown">
+                                <input type="checkbox" name="color" value="brown">
+                                <span class="color-checkbox" style="background-color: #a0522d;"></span>
+                                Brown
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Size Filter -->
+                    <div class="filter-group">
+                        <h4 class="filter-title">Size</h4>
+                        <div class="size-options">
+                            <label class="size-option">
+                                <input type="checkbox" name="size" value="xs">
+                                <span class="size-checkbox">XS</span>
+                            </label>
+                            <label class="size-option">
+                                <input type="checkbox" name="size" value="s">
+                                <span class="size-checkbox">S</span>
+                            </label>
+                            <label class="size-option">
+                                <input type="checkbox" name="size" value="m">
+                                <span class="size-checkbox">M</span>
+                            </label>
+                            <label class="size-option">
+                                <input type="checkbox" name="size" value="l">
+                                <span class="size-checkbox">L</span>
+                            </label>
+                            <label class="size-option">
+                                <input type="checkbox" name="size" value="xl">
+                                <span class="size-checkbox">XL</span>
+                            </label>
+                            <label class="size-option">
+                                <input type="checkbox" name="size" value="xxl">
+                                <span class="size-checkbox">XXL</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Brand Filter -->
+                    <div class="filter-group">
+                        <h4 class="filter-title">Brands</h4>
+                        <div class="filter-options">
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="nike">
+                                <span class="checkmark"></span>
+                                Nike
+                                <span class="item-count">(12)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="adidas">
+                                <span class="checkmark"></span>
+                                Adidas
+                                <span class="item-count">(8)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="gucci">
+                                <span class="checkmark"></span>
+                                Gucci
+                                <span class="item-count">(5)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="prada">
+                                <span class="checkmark"></span>
+                                Prada
+                                <span class="item-count">(7)</span>
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="sheikh">
+                                <span class="checkmark"></span>
+                                SHEIKH
+                                <span class="item-count">(15)</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-actions">
+                        <button class="btn-apply-filters">Apply Filters</button>
+                        <button class="btn-reset-filters">Reset All</button>
+                    </div>
+                </aside>
+                
+                <!-- Products Grid -->
+                <div class="products-grid">
+                    <div class="products-header">
+                        <h3>Showing <span id="products-count">24</span> products</h3>
+                        <div class="view-options">
+                            <button class="view-option active" data-view="grid"><i class="fas fa-th"></i></button>
+                            <button class="view-option" data-view="list"><i class="fas fa-list"></i></button>
+                        </div>
+                    </div>
+                    
+                    <div class="products-container grid-view" id="products-container">
+                        <!-- Product cards will be loaded here -->
+                    </div>
+                    
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="page-nav disabled"><i class="fas fa-chevron-left"></i></button>
+                        <button class="page-number active">1</button>
+                        <button class="page-number">2</button>
+                        <button class="page-number">3</button>
+                        <button class="page-number">4</button>
+                        <button class="page-nav"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Quick View Modal -->
+    <div class="quick-view-modal" id="quick-view-modal">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="close-modal" id="close-modal"><i class="fas fa-times"></i></button>
+            <div class="modal-product">
+                <!-- Content will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1: About -->
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="SHEIKH'S STORE" loading="lazy">
+                        <span>SHEIKH'S STORE</span>
+                    </div>
+                    <p class="footer-about">
+                        Luxury fashion destination offering premium watches, apparel, and accessories for the modern connoisseur.
+                    </p>
+                    <div class="payment-methods">
+                        <img src="assets/images/payments/visa.svg" alt="Visa" loading="lazy">
+                        <img src="assets/images/payments/mastercard.svg" alt="Mastercard" loading="lazy">
+                        <img src="assets/images/payments/paypal.svg" alt="PayPal" loading="lazy">
+                        <img src="assets/images/payments/apple-pay.svg" alt="Apple Pay" loading="lazy">
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="footer-col">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Customer Service -->
+                <div class="footer-col">
+                    <h3 class="footer-title">Customer Service</h3>
+                    <ul class="footer-links">
+                        <li><a href="faq.html">FAQs</a></li>
+                        <li><a href="shipping.html">Shipping Policy</a></li>
+                        <li><a href="returns.html">Returns & Exchanges</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="size-guide.html">Size Guide</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact Info -->
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Luxury Avenue, Dubai, UAE</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:+971501234567">+971 50 123 4567</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@sheikhsstore.com">info@sheikhsstore.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon-Fri: 9AM - 8PM<br>Sat-Sun: 10AM - 6PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2023 SHEIKH'S STORE. All rights reserved.
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/shop.js"></script>
+    
+    <!-- Swiper JS -->
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+</body>
+</html>

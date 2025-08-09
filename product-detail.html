@@ -1,0 +1,552 @@
+<!-- product-detail.html -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Chrono Watch | SHEIKH'S STORE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/product.css">
+</head>
+<body>
+ <header class="main-header">
+    <div class="container">
+        <div class="header-inner">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="SHEIKH'S STORE Logo">
+                <span>SHEIKH'S STORE</span>
+            </a>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="categories.html" class="nav-link">Categories</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Header Icons -->
+            <div class="header-icons">
+                <a href="wishlist.html" class="icon-link" aria-label="Wishlist">
+                    <i class="far fa-heart"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <a href="cart.html" class="icon-link" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+        <!-- Mobile Navigation Toggle -->
+        <div class="hamburger-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+    
+    <!-- Mobile Navigation -->
+    
+    <!-- Navigation Overlay -->
+    <div class="nav-overlay"></div>
+</header>
+
+    <main class="product-main">
+        <!-- Breadcrumb Navigation -->
+        <nav class="breadcrumb">
+            <div class="container">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="shop.html">Watches</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Royal Chrono Watch</span>
+            </div>
+        </nav>
+
+        <!-- Product Gallery + Details -->
+        <section class="product-detail">
+            <div class="container">
+                <div class="product-gallery">
+                    <!-- Main Image Swiper -->
+                    <div class="swiper main-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="assets/images/products/watch-1.jpg" alt="Royal Chrono Watch - Front View" loading="lazy">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="assets/images/products/watch-2.jpg" alt="Royal Chrono Watch - Side View" loading="lazy">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="assets/images/products/watch-3.jpg" alt="Royal Chrono Watch - Back View" loading="lazy">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="assets/images/products/watch-4.jpg" alt="Royal Chrono Watch - Wrist View" loading="lazy">
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+
+                    <!-- Thumbnail Swiper -->
+                    <div class="swiper thumbnail-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="assets/images/products/watch-thumb-1.jpg" alt="Thumbnail 1" loading="lazy">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="assets/images/products/watch-thumb-2.jpg" alt="Thumbnail 2" loading="lazy">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="assets/images/products/watch-thumb-3.jpg" alt="Thumbnail 3" loading="lazy">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="assets/images/products/watch-thumb-4.jpg" alt="Thumbnail 4" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-info">
+                    <h1 class="product-title">Royal Chrono Watch</h1>
+                    <div class="product-meta">
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-value">4.7</span>
+                            <a href="#reviews" class="review-count">(142 Reviews)</a>
+                        </div>
+                        <div class="product-sku">SKU: RCW-2023-GLD</div>
+                        <div class="product-availability in-stock">In Stock</div>
+                    </div>
+
+                    <div class="product-price">
+                        <span class="current-price">$349.99</span>
+                        <span class="original-price">$399.99</span>
+                        <span class="discount-badge">Save 13%</span>
+                    </div>
+
+                    <div class="product-description">
+                        <p>Experience timeless elegance with our Royal Chrono Watch. Crafted with precision stainless steel and genuine leather, this watch features a sapphire crystal face and 50m water resistance. The perfect blend of luxury and functionality.</p>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-check-circle"></i> 42mm stainless steel case</li>
+                            <li><i class="fas fa-check-circle"></i> Genuine leather strap</li>
+                            <li><i class="fas fa-check-circle"></i> Sapphire crystal glass</li>
+                            <li><i class="fas fa-check-circle"></i> 50m water resistant</li>
+                            <li><i class="fas fa-check-circle"></i> 2-year international warranty</li>
+                        </ul>
+                    </div>
+
+                    <form class="product-options">
+                        <!-- Color Selection -->
+                        <div class="option-group">
+                            <label>Color:</label>
+                            <div class="color-options">
+                                <input type="radio" name="color" id="color-gold" value="gold" checked>
+                                <label for="color-gold" style="background-color: #d4af37;" data-tooltip="Gold"></label>
+                                
+                                <input type="radio" name="color" id="color-silver" value="silver">
+                                <label for="color-silver" style="background-color: #c0c0c0;" data-tooltip="Silver"></label>
+                                
+                                <input type="radio" name="color" id="color-rose" value="rose">
+                                <label for="color-rose" style="background-color: #e0bfb8;" data-tooltip="Rose Gold"></label>
+                                
+                                <input type="radio" name="color" id="color-black" value="black">
+                                <label for="color-black" style="background-color: #1a1a1a;" data-tooltip="Black"></label>
+                            </div>
+                        </div>
+
+                        <!-- Size Selection -->
+                        <div class="option-group">
+                            <label for="size">Strap Size:</label>
+                            <select id="size" name="size">
+                                <option value="small">Small (6.5-7.5")</option>
+                                <option value="medium" selected>Medium (7.5-8.5")</option>
+                                <option value="large">Large (8.5-9.5")</option>
+                            </select>
+                        </div>
+
+                        <!-- Quantity -->
+                        <div class="option-group quantity-group">
+                            <label>Quantity:</label>
+                            <div class="quantity-selector">
+                                <button type="button" class="quantity-btn minus"><i class="fas fa-minus"></i></button>
+                                <input type="number" name="quantity" value="1" min="1" max="10">
+                                <button type="button" class="quantity-btn plus"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="product-actions">
+                            <button type="submit" class="btn btn-primary add-to-cart">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                            <button type="button" class="btn btn-outline buy-now">
+                                Buy Now
+                            </button>
+                            <button type="button" class="wishlist-btn">
+                                <i class="far fa-heart"></i>
+                            </button>
+                        </div>
+                    </form>
+
+                    <div class="product-meta-footer">
+                        <div class="meta-item">
+                            <i class="fas fa-truck"></i>
+                            <span>Free shipping on orders over $100</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-undo"></i>
+                            <span>30-day easy returns</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Secure payment</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Tabs -->
+        <section class="product-tabs">
+            <div class="container">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="description">Description</button>
+                    <button class="tab-btn" data-tab="specs">Specifications</button>
+                    <button class="tab-btn" data-tab="reviews">Reviews (142)</button>
+                    <button class="tab-btn" data-tab="shipping">Shipping & Returns</button>
+                </div>
+
+                <div class="tabs-content">
+                    <!-- Description Tab -->
+                    <div class="tab-pane active" id="description">
+                        <h3>Product Story</h3>
+                        <p>The Royal Chrono Watch collection represents our commitment to precision craftsmanship and timeless design. Each timepiece is assembled by master watchmakers in Switzerland, using only the finest materials.</p>
+                        
+                        <h3>Key Features</h3>
+                        <ul>
+                            <li><strong>Movement:</strong> Swiss quartz chronograph movement with 1/10 second accuracy</li>
+                            <li><strong>Case:</strong> 42mm 316L stainless steel with anti-reflective coating</li>
+                            <li><strong>Strap:</strong> Genuine Italian leather with quick-release spring bars</li>
+                            <li><strong>Crystal:</strong> Scratch-resistant sapphire with anti-reflective coating</li>
+                            <li><strong>Water Resistance:</strong> 5 ATM (50 meters)</li>
+                        </ul>
+                        
+                        <div class="video-container">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Product Video" frameborder="0" allowfullscreen></iframe>
+                        </div>
+                    </div>
+
+                    <!-- Specifications Tab -->
+                    <div class="tab-pane" id="specs">
+                        <table class="specs-table">
+                            <tr>
+                                <th>Brand</th>
+                                <td>Sheikh's Collection</td>
+                            </tr>
+                            <tr>
+                                <th>Model Number</th>
+                                <td>RCW-2023</td>
+                            </tr>
+                            <tr>
+                                <th>Movement</th>
+                                <td>Swiss Quartz Chronograph</td>
+                            </tr>
+                            <tr>
+                                <th>Case Material</th>
+                                <td>316L Stainless Steel</td>
+                            </tr>
+                            <tr>
+                                <th>Case Diameter</th>
+                                <td>42mm</td>
+                            </tr>
+                            <tr>
+                                <th>Water Resistance</th>
+                                <td>50 meters</td>
+                            </tr>
+                            <tr>
+                                <th>Warranty</th>
+                                <td>2 Years International</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <!-- Reviews Tab -->
+                    <div class="tab-pane" id="reviews">
+                        <div class="review-summary">
+                            <div class="overall-rating">
+                                <div class="rating-value">4.7</div>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <div class="rating-count">Based on 142 reviews</div>
+                            </div>
+                            <div class="rating-bars">
+                                <div class="rating-bar">
+                                    <span>5 Stars</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 78%;"></div>
+                                    </div>
+                                    <span>78%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span>4 Stars</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 15%;"></div>
+                                    </div>
+                                    <span>15%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span>3 Stars</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 5%;"></div>
+                                    </div>
+                                    <span>5%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span>2 Stars</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 1%;"></div>
+                                    </div>
+                                    <span>1%</span>
+                                </div>
+                                <div class="rating-bar">
+                                    <span>1 Star</span>
+                                    <div class="bar-container">
+                                        <div class="bar" style="width: 1%;"></div>
+                                    </div>
+                                    <span>1%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-list">
+                            <!-- Review 1 -->
+                            <div class="review">
+                                <div class="review-header">
+                                    <div class="review-author">Ahmed K.</div>
+                                    <div class="review-rating">
+                                        <div class="stars">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                        <div class="review-date">2 weeks ago</div>
+                                    </div>
+                                </div>
+                                <div class="review-title">Exceptional Quality</div>
+                                <div class="review-content">
+                                    <p>This watch exceeded all my expectations. The craftsmanship is impeccable and it looks even better in person than in the photos. The leather strap is soft and comfortable right out of the box.</p>
+                                </div>
+                            </div>
+
+                            <!-- Review 2 -->
+                            <div class="review">
+                                <div class="review-header">
+                                    <div class="review-author">Sarah M.</div>
+                                    <div class="review-rating">
+                                        <div class="stars">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="far fa-star"></i>
+                                        </div>
+                                        <div class="review-date">1 month ago</div>
+                                    </div>
+                                </div>
+                                <div class="review-title">Beautiful but...</div>
+                                <div class="review-content">
+                                    <p>Absolutely stunning watch, gets compliments every time I wear it. Only reason for 4 stars is that the gold color is slightly different than shown in the product images - a bit more yellow than rose gold.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-outline load-more-reviews">Load More Reviews</button>
+
+                        <div class="review-form">
+                            <h3>Write a Review</h3>
+                            <form>
+                                <div class="form-group">
+                                    <label>Your Rating</label>
+                                    <div class="rating-input">
+                                        <input type="radio" name="rating" id="rating-5" value="5">
+                                        <label for="rating-5" class="far fa-star"></label>
+                                        <input type="radio" name="rating" id="rating-4" value="4">
+                                        <label for="rating-4" class="far fa-star"></label>
+                                        <input type="radio" name="rating" id="rating-3" value="3">
+                                        <label for="rating-3" class="far fa-star"></label>
+                                        <input type="radio" name="rating" id="rating-2" value="2">
+                                        <label for="rating-2" class="far fa-star"></label>
+                                        <input type="radio" name="rating" id="rating-1" value="1">
+                                        <label for="rating-1" class="far fa-star"></label>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="review-title">Review Title</label>
+                                    <input type="text" id="review-title" placeholder="Summarize your experience">
+                                </div>
+                                <div class="form-group">
+                                    <label for="review-text">Your Review</label>
+                                    <textarea id="review-text" rows="5" placeholder="Share details of your experience with this product"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Submit Review</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Shipping Tab -->
+                    <div class="tab-pane" id="shipping">
+                        <h3>Shipping Information</h3>
+                        <p>We offer worldwide shipping with the following options:</p>
+                        <ul>
+                            <li><strong>Standard Shipping:</strong> 3-5 business days - Free on orders over $100</li>
+                            <li><strong>Express Shipping:</strong> 1-2 business days - $15</li>
+                            <li><strong>International Shipping:</strong> 5-10 business days - Rates vary by destination</li>
+                        </ul>
+                        
+                        <h3>Returns & Exchanges</h3>
+                        <p>We offer a 30-day return policy for unworn, undamaged items with original packaging:</p>
+                        <ol>
+                            <li>Initiate return through your account page</li>
+                            <li>Print prepaid return label</li>
+                            <li>Package items securely</li>
+                            <li>Drop off at any carrier location</li>
+                        </ol>
+                        <p>Refunds are processed within 3-5 business days after we receive your return.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Related Products -->
+        <section class="related-products">
+            <div class="container">
+                <h2 class="section-title">You May Also Like</h2>
+                <div class="products-grid">
+                    <!-- Product cards from index.html -->
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="product-3d-viewer" data-product-id="123">
+    <!-- Three.js will inject canvas here -->
+    <!-- Fallback image -->
+    <img src="assets/images/products/watch-1.jpg" alt="Product 3D View" class="css-3d-fallback-img" style="display: none;">
+</div>
+
+    <!-- Footer (Same as index.html) -->
+<!-- Add this after the Newsletter section -->
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <!-- Column 1: About -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.png" alt="SHEIKH'S STORE" loading="lazy">
+                    <span>SHEIKH'S STORE</span>
+                </div>
+                <p class="footer-about">
+                    Luxury fashion destination offering premium watches, apparel, and accessories for the modern connoisseur.
+                </p>
+                <div class="payment-methods">
+                    <img src="assets/images/payments/visa.svg" alt="Visa" loading="lazy">
+                    <img src="assets/images/payments/mastercard.svg" alt="Mastercard" loading="lazy">
+                    <img src="assets/images/payments/paypal.svg" alt="PayPal" loading="lazy">
+                    <img src="assets/images/payments/apple-pay.svg" alt="Apple Pay" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Customer Service -->
+            <div class="footer-col">
+                <h3 class="footer-title">Customer Service</h3>
+                <ul class="footer-links">
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="shipping.html">Shipping Policy</a></li>
+                    <li><a href="returns.html">Returns & Exchanges</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="size-guide.html">Size Guide</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact Info -->
+            <div class="footer-col">
+                <h3 class="footer-title">Contact Us</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Luxury Avenue, Dubai, UAE</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+971501234567">+971 50 123 4567</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@sheikhsstore.com">info@sheikhsstore.com</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Fri: 9AM - 8PM<br>Sat-Sun: 10AM - 6PM</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                &copy; 2023 SHEIKH'S STORE. All rights reserved.
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/product.js"></script>
+</body>
+</html>

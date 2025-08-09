@@ -1,0 +1,250 @@
+<!-- wishlist.html -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist | SHEIKH'S STORE</title>
+    <meta name="description" content="Your saved items at SHEIKH'S STORE">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/logo.png" type="image/png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header (same as other pages) -->
+   <header class="main-header">
+    <div class="container">
+        <div class="header-inner">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="SHEIKH'S STORE Logo">
+                <span>SHEIKH'S STORE</span>
+            </a>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="categories.html" class="nav-link">Categories</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Header Icons -->
+            <div class="header-icons">
+                <a href="wishlist.html" class="icon-link" aria-label="Wishlist">
+                    <i class="far fa-heart"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <a href="cart.html" class="icon-link" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+        <!-- Mobile Navigation Toggle -->
+        <div class="hamburger-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+    
+    <!-- Mobile Navigation -->
+    
+    <!-- Navigation Overlay -->
+    <div class="nav-overlay"></div>
+</header>
+
+    <!-- Wishlist Hero Section -->
+    <section class="wishlist-hero">
+        <div class="container">
+            <h1 class="hero-title">Your Wishlist</h1>
+            <p class="hero-subtitle">Save your favorite items for later</p>
+        </div>
+    </section>
+
+    <!-- Wishlist Content -->
+    <main class="wishlist-content">
+        <div class="container">
+            <div class="wishlist-header">
+                <h2>Saved Items (<span id="wishlist-count">3</span>)</h2>
+                <button class="btn-clear-wishlist">Clear All</button>
+            </div>
+            
+            <div class="wishlist-items">
+                <!-- Wishlist Item 1 -->
+                <div class="wishlist-item" data-id="1">
+                    <div class="item-image">
+                        <img src="assets/images/products/shoe1.jpg" alt="Premium Running Shoes">
+                        <button class="btn-remove-wishlist"><i class="fas fa-times"></i></button>
+                    </div>
+                    <div class="item-details">
+                        <h3>Premium Running Shoes</h3>
+                        <div class="price">$129.99</div>
+                        <div class="availability">In Stock</div>
+                        <div class="item-actions">
+                            <button class="btn-add-to-cart">Add to Cart</button>
+                            <button class="btn-view-product">View Product</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Wishlist Item 2 -->
+                <div class="wishlist-item" data-id="2">
+                    <div class="item-image">
+                        <img src="assets/images/products/watch1.jpg" alt="Luxury Chronograph Watch">
+                        <button class="btn-remove-wishlist"><i class="fas fa-times"></i></button>
+                    </div>
+                    <div class="item-details">
+                        <h3>Luxury Chronograph Watch</h3>
+                        <div class="price">$349.99 <span class="original-price">$399.99</span></div>
+                        <div class="availability">Low Stock</div>
+                        <div class="item-actions">
+                            <button class="btn-add-to-cart">Add to Cart</button>
+                            <button class="btn-view-product">View Product</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Wishlist Item 3 -->
+                <div class="wishlist-item" data-id="3">
+                    <div class="item-image">
+                        <img src="assets/images/products/bag1.jpg" alt="Designer Leather Bag">
+                        <button class="btn-remove-wishlist"><i class="fas fa-times"></i></button>
+                    </div>
+                    <div class="item-details">
+                        <h3>Designer Leather Bag</h3>
+                        <div class="price">$199.99</div>
+                        <div class="availability">Out of Stock</div>
+                        <div class="item-actions">
+                            <button class="btn-add-to-cart" disabled>Add to Cart</button>
+                            <button class="btn-view-product">View Product</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Empty Wishlist State (hidden by default) -->
+            <div class="empty-wishlist" style="display: none;">
+                <div class="empty-icon">
+                    <i class="far fa-heart"></i>
+                </div>
+                <h3>Your wishlist is empty</h3>
+                <p>Save your favorite items here to purchase them later</p>
+                <a href="shop.html" class="btn-shop-now">Shop Now</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (same as other pages) -->
+    <!-- Add this after the Newsletter section -->
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <!-- Column 1: About -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.png" alt="SHEIKH'S STORE" loading="lazy">
+                    <span>SHEIKH'S STORE</span>
+                </div>
+                <p class="footer-about">
+                    Luxury fashion destination offering premium watches, apparel, and accessories for the modern connoisseur.
+                </p>
+                <div class="payment-methods">
+                    <img src="assets/images/payments/visa.svg" alt="Visa" loading="lazy">
+                    <img src="assets/images/payments/mastercard.svg" alt="Mastercard" loading="lazy">
+                    <img src="assets/images/payments/paypal.svg" alt="PayPal" loading="lazy">
+                    <img src="assets/images/payments/apple-pay.svg" alt="Apple Pay" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Customer Service -->
+            <div class="footer-col">
+                <h3 class="footer-title">Customer Service</h3>
+                <ul class="footer-links">
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="shipping.html">Shipping Policy</a></li>
+                    <li><a href="returns.html">Returns & Exchanges</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="size-guide.html">Size Guide</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact Info -->
+            <div class="footer-col">
+                <h3 class="footer-title">Contact Us</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Luxury Avenue, Dubai, UAE</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+971501234567">+971 50 123 4567</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@sheikhsstore.com">info@sheikhsstore.com</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Fri: 9AM - 8PM<br>Sat-Sun: 10AM - 6PM</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                &copy; 2023 SHEIKH'S STORE. All rights reserved.
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/wishlist.js"></script>
+</body>
+</html>

@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories - SHEIKH'S STORE</title>
+    <meta name="description" content="Browse luxury categories at SHEIKH'S STORE - Premium watches, fashion, jewelry and accessories">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" as="style">
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="css/animations.css" as="style">
+    <link rel="preload" href="js/main.js" as="script">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/logo.png" type="image/png">
+    
+    <!-- Inline critical CSS -->
+    <style>
+        .loader-wrapper {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+        .loader {
+            width: 50px;
+            height: 50px;
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #764ba2;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader-wrapper">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-inner">
+               <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="SHEIKH'S STORE Logo">
+                <span>SHEIKH'S STORE</span>
+            </a>
+                
+                <!-- Main Navigation -->
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="shop.html" class="nav-link">Shop</a></li>
+                        <li><a href="categories.html" class="nav-link active">Categories</a></li>
+                        <li><a href="about.html" class="nav-link">About</a></li>
+                        <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Header Icons -->
+                <div class="header-icons">
+                    <a href="wishlist.html" class="icon-link" aria-label="Wishlist">
+                        <i class="far fa-heart"></i>
+                        <span class="icon-badge">0</span>
+                    </a>
+                    <a href="cart.html" class="icon-link" aria-label="Cart">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="icon-badge">0</span>
+                    </a>
+                    <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                        <span class="bar"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+   
+
+    <!-- Categories Hero Section -->
+    <section class="categories-hero">
+        <div class="container">
+            <div class="categories-hero-content" data-aos="fade-up">
+                <h1 class="categories-hero-title">Our Premium Collections</h1>
+                <p class="categories-hero-text">Discover luxury across all categories</p>
+            </div>
+        </div>
+        <!-- Fallback background if image fails to load -->
+        <div class="categories-hero-overlay" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+    </section>
+
+    <!-- Breadcrumbs -->
+    <div class="breadcrumbs">
+        <div class="container">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li>Categories</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Categories Section -->
+    <section class="main-categories">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Browse Our Categories</h2>
+                <p class="section-subtitle">Select from our premium collections</p>
+            </div>
+
+            <div class="categories-grid">
+                <!-- Category 1 - With lazy loading and width/height attributes -->
+                <div class="category-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="category-image">
+                        <img src="assets/images/categories/watches.jpg" alt="Luxury Watches" loading="lazy" width="400" height="300">
+                        <div class="category-overlay">
+                            <a href="shop.html?category=watches" class="btn btn-outline">View Collection</a>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3 class="category-title">Luxury Watches</h3>
+                        <p class="category-count">42 Products</p>
+                    </div>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="category-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="category-image">
+                        <img src="assets/images/categories/mens-fashion.jpg" alt="Men's Fashion" loading="lazy" width="400" height="300">
+                        <div class="category-overlay">
+                            <a href="shop.html?category=mens-fashion" class="btn btn-outline">View Collection</a>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3 class="category-title">Men's Fashion</h3>
+                        <p class="category-count">36 Products</p>
+                    </div>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="category-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="category-image">
+                        <img src="assets/images/categories/jewelry.jpg" alt="Fine Jewelry" loading="lazy" width="400" height="300">
+                        <div class="category-overlay">
+                            <a href="shop.html?category=jewelry" class="btn btn-outline">View Collection</a>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3 class="category-title">Fine Jewelry</h3>
+                        <p class="category-count">28 Products</p>
+                    </div>
+                </div>
+
+                <!-- Category 4 -->
+                <div class="category-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="category-image">
+                        <img src="assets/images/categories/accessories.jpg" alt="Accessories" loading="lazy" width="400" height="300">
+                        <div class="category-overlay">
+                            <a href="shop.html?category=accessories" class="btn btn-outline">View Collection</a>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3 class="category-title">Accessories</h3>
+                        <p class="category-count">31 Products</p>
+                    </div>
+                </div>
+
+                <!-- Category 5 -->
+                <div class="category-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="category-image">
+                        <img src="assets/images/categories/footwear.jpg" alt="Premium Footwear" loading="lazy" width="400" height="300">
+                        <div class="category-overlay">
+                            <a href="shop.html?category=footwear" class="btn btn-outline">View Collection</a>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3 class="category-title">Premium Footwear</h3>
+                        <p class="category-count">25 Products</p>
+                    </div>
+                </div>
+
+                <!-- Category 6 -->
+                <div class="category-card" data-aos="fade-up" data-aos-delay="350">
+                    <div class="category-image">
+                        <img src="assets/images/categories/perfumes.jpg" alt="Luxury Fragrances" loading="lazy" width="400" height="300">
+                        <div class="category-overlay">
+                            <a href="shop.html?category=fragrances" class="btn btn-outline">View Collection</a>
+                        </div>
+                    </div>
+                    <div class="category-info">
+                        <h3 class="category-title">Luxury Fragrances</h3>
+                        <p class="category-count">19 Products</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Brands Section -->
+    <section class="featured-brands">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Featured Brands</h2>
+                <p class="section-subtitle">Shop by your favorite luxury brands</p>
+            </div>
+
+            <div class="brands-slider" data-aos="fade-up">
+                <div class="swiper-wrapper">
+                    <div class="brand-slide">
+                        <img src="assets/images/brands/rolex.png" alt="Rolex" loading="lazy" width="120" height="40">
+                    </div>
+                    <div class="brand-slide">
+                        <img src="assets/images/brands/gucci.png" alt="Gucci" loading="lazy" width="120" height="40">
+                    </div>
+                    <div class="brand-slide">
+                        <img src="assets/images/brands/patek.png" alt="Patek Philippe" loading="lazy" width="120" height="40">
+                    </div>
+                    <div class="brand-slide">
+                        <img src="assets/images/brands/armani.png" alt="Armani" loading="lazy" width="120" height="40">
+                    </div>
+                    <div class="brand-slide">
+                        <img src="assets/images/brands/cartier.png" alt="Cartier" loading="lazy" width="120" height="40">
+                    </div>
+                    <div class="brand-slide">
+                        <img src="assets/images/brands/hermes.png" alt="Hermes" loading="lazy" width="120" height="40">
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content" data-aos="fade-up">
+                <h2 class="newsletter-title">Join Our Newsletter</h2>
+                <p class="newsletter-text">Subscribe to get updates on new arrivals, special offers and other discount information.</p>
+                
+                <form class="newsletter-form">
+                    <div class="form-group">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </div>
+                </form>
+                
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Column 1: About -->
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="SHEIKH'S STORE" loading="lazy" width="120" height="40">
+                        <span>SHEIKH'S STORE</span>
+                    </div>
+                    <p class="footer-about">
+                        Luxury fashion destination offering premium watches, apparel, and accessories for the modern connoisseur.
+                    </p>
+                    <div class="payment-methods">
+                        <img src="assets/images/payments/visa.svg" alt="Visa" loading="lazy" width="40" height="25">
+                        <img src="assets/images/payments/mastercard.svg" alt="Mastercard" loading="lazy" width="40" height="25">
+                        <img src="assets/images/payments/paypal.svg" alt="PayPal" loading="lazy" width="40" height="25">
+                        <img src="assets/images/payments/apple-pay.svg" alt="Apple Pay" loading="lazy" width="40" height="25">
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="footer-col">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Customer Service -->
+                <div class="footer-col">
+                    <h3 class="footer-title">Customer Service</h3>
+                    <ul class="footer-links">
+                        <li><a href="faq.html">FAQs</a></li>
+                        <li><a href="shipping.html">Shipping Policy</a></li>
+                        <li><a href="returns.html">Returns & Exchanges</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="size-guide.html">Size Guide</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact Info -->
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Luxury Avenue, Dubai, UAE</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:+971501234567">+971 50 123 4567</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@sheikhsstore.com">info@sheikhsstore.com</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon-Fri: 9AM - 8PM<br>Sat-Sun: 10AM - 6PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2023 SHEIKH'S STORE. All rights reserved.
+                </div>
+                <div class="footer-social">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <!-- Load scripts with defer for better performance -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.5/swiper-bundle.min.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/animations.js" defer></script>
+    <script src="js/sliders.js" defer></script>
+    
+    <script>
+        // Initialize AOS animation library
+        document.addEventListener('DOMContentLoaded', function() {
+            AOS.init({
+                duration: 800,
+                easing: 'ease-in-out',
+                once: true
+            });
+
+            // Page loader
+            window.addEventListener('load', function() {
+                const loader = document.querySelector('.loader-wrapper');
+                setTimeout(() => {
+                    loader.style.opacity = '0';
+                    setTimeout(() => {
+                        loader.style.display = 'none';
+                    }, 300);
+                }, 500);
+            });
+        });
+    </script>
+</body>
+</html>

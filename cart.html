@@ -1,0 +1,309 @@
+<!-- cart.html -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Shopping Cart | SHEIKH'S STORE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+<body>
+    <!-- Header (Same as index.html) -->
+    
+<header class="main-header">
+    <div class="container">
+        <div class="header-inner">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="SHEIKH'S STORE Logo">
+                <span>SHEIKH'S STORE</span>
+            </a>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="categories.html" class="nav-link">Categories</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Header Icons -->
+            <div class="header-icons">
+                <a href="wishlist.html" class="icon-link" aria-label="Wishlist">
+                    <i class="far fa-heart"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <a href="cart.html" class="icon-link" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+        <!-- Mobile Navigation Toggle -->
+        <div class="hamburger-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+    
+    <!-- Mobile Navigation -->
+    
+    <!-- Navigation Overlay -->
+    <div class="nav-overlay"></div>
+</header>
+
+    <main class="cart-main">
+        <!-- Breadcrumb Navigation -->
+        <nav class="breadcrumb">
+            <div class="container">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Shopping Cart</span>
+            </div>
+        </nav>
+
+        <div class="container">
+            <div class="cart-layout">
+                <!-- Cart Items Section -->
+                <section class="cart-items">
+                    <h1 class="section-title">Your Shopping Cart</h1>
+                    
+                    <div class="cart-header">
+                        <div class="header-product">Product</div>
+                        <div class="header-price">Price</div>
+                        <div class="header-quantity">Quantity</div>
+                        <div class="header-total">Total</div>
+                        <div class="header-remove"></div>
+                    </div>
+                    
+                    <!-- Cart Item 1 -->
+                    <div class="cart-item">
+                        <div class="item-product">
+                            <div class="product-image">
+                                <img src="assets/images/products/watch-1.jpg" alt="Royal Chrono Watch" loading="lazy">
+                            </div>
+                            <div class="product-details">
+                                <h3 class="product-title">Royal Chrono Watch</h3>
+                                <div class="product-variant">Color: Gold | Size: Medium</div>
+                                <div class="product-sku">SKU: RCW-2023-GLD</div>
+                            </div>
+                        </div>
+                        <div class="item-price">$349.99</div>
+                        <div class="item-quantity">
+                            <div class="quantity-selector">
+                                <button type="button" class="quantity-btn minus"><i class="fas fa-minus"></i></button>
+                                <input type="number" value="1" min="1" max="10">
+                                <button type="button" class="quantity-btn plus"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="item-total">$349.99</div>
+                        <div class="item-remove">
+                            <button class="remove-btn" aria-label="Remove item">
+                                <i class="fas fa-trash-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Cart Item 2 -->
+                    <div class="cart-item">
+                        <div class="item-product">
+                            <div class="product-image">
+                                <img src="assets/images/products/shoes-1.jpg" alt="Leather Oxford Shoes" loading="lazy">
+                            </div>
+                            <div class="product-details">
+                                <h3 class="product-title">Leather Oxford Shoes</h3>
+                                <div class="product-variant">Color: Brown | Size: 10</div>
+                                <div class="product-sku">SKU: LOX-2023-BRN</div>
+                            </div>
+                        </div>
+                        <div class="item-price">$189.99</div>
+                        <div class="item-quantity">
+                            <div class="quantity-selector">
+                                <button type="button" class="quantity-btn minus"><i class="fas fa-minus"></i></button>
+                                <input type="number" value="1" min="1" max="10">
+                                <button type="button" class="quantity-btn plus"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="item-total">$189.99</div>
+                        <div class="item-remove">
+                            <button class="remove-btn" aria-label="Remove item">
+                                <i class="fas fa-trash-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Cart Actions -->
+                    <div class="cart-actions">
+                        <a href="shop.html" class="btn btn-outline">
+                            <i class="fas fa-arrow-left"></i> Continue Shopping
+                        </a>
+                        <button class="btn btn-outline update-cart">
+                            Update Cart
+                        </button>
+                    </div>
+                </section>
+                
+                <!-- Order Summary Section -->
+                <aside class="order-summary">
+                    <h2 class="summary-title">Order Summary</h2>
+                    
+                    <div class="summary-details">
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span>$539.98</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping</span>
+                            <span class="free-shipping">Free</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Tax</span>
+                            <span>$43.20</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total</span>
+                            <span>$583.18</span>
+                        </div>
+                    </div>
+                    
+                    <div class="coupon-form">
+                        <label for="coupon">Have a coupon code?</label>
+                        <div class="coupon-input">
+                            <input type="text" id="coupon" placeholder="Enter coupon code">
+                            <button type="button" class="btn btn-outline apply-coupon">Apply</button>
+                        </div>
+                    </div>
+                    
+                    <a href="checkout.html" class="btn btn-primary checkout-btn">
+                        Proceed to Checkout
+                    </a>
+                    
+                    <div class="payment-methods">
+                        <img src="assets/images/payments/visa.svg" alt="Visa" loading="lazy">
+                        <img src="assets/images/payments/mastercard.svg" alt="Mastercard" loading="lazy">
+                        <img src="assets/images/payments/paypal.svg" alt="PayPal" loading="lazy">
+                        <img src="assets/images/payments/apple-pay.svg" alt="Apple Pay" loading="lazy">
+                    </div>
+                    
+                    <div class="secure-checkout">
+                        <i class="fas fa-lock"></i>
+                        <span>Secure SSL Checkout</span>
+                    </div>
+                </aside>
+            </div>
+            
+            <!-- Recently Viewed -->
+            <section class="recently-viewed">
+                <h2 class="section-title">Recently Viewed</h2>
+                <div class="products-grid">
+                    <!-- Product cards from index.html -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer (Same as index.html) -->
+  
+    <!-- Add this after the Newsletter section -->
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <!-- Column 1: About -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.png" alt="SHEIKH'S STORE" loading="lazy">
+                    <span>SHEIKH'S STORE</span>
+                </div>
+                <p class="footer-about">
+                    Luxury fashion destination offering premium watches, apparel, and accessories for the modern connoisseur.
+                </p>
+                <div class="payment-methods">
+                    <img src="assets/images/payments/visa.svg" alt="Visa" loading="lazy">
+                    <img src="assets/images/payments/mastercard.svg" alt="Mastercard" loading="lazy">
+                    <img src="assets/images/payments/paypal.svg" alt="PayPal" loading="lazy">
+                    <img src="assets/images/payments/apple-pay.svg" alt="Apple Pay" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Customer Service -->
+            <div class="footer-col">
+                <h3 class="footer-title">Customer Service</h3>
+                <ul class="footer-links">
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="shipping.html">Shipping Policy</a></li>
+                    <li><a href="returns.html">Returns & Exchanges</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="size-guide.html">Size Guide</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact Info -->
+            <div class="footer-col">
+                <h3 class="footer-title">Contact Us</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Luxury Avenue, Dubai, UAE</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+971501234567">+971 50 123 4567</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@sheikhsstore.com">info@sheikhsstore.com</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Fri: 9AM - 8PM<br>Sat-Sun: 10AM - 6PM</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                &copy; 2023 SHEIKH'S STORE. All rights reserved.
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

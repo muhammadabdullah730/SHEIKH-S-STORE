@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation | SHEIKH'S STORE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/confirmation.css">
+</head>
+<body>
+    <!-- Header (Same as index.html) -->
+    
+<header class="main-header">
+    <div class="container">
+        <div class="header-inner">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="SHEIKH'S STORE Logo">
+                <span>SHEIKH'S STORE</span>
+            </a>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="categories.html" class="nav-link">Categories</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Header Icons -->
+            <div class="header-icons">
+                <a href="wishlist.html" class="icon-link" aria-label="Wishlist">
+                    <i class="far fa-heart"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <a href="cart.html" class="icon-link" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+        <!-- Mobile Navigation Toggle -->
+        <div class="hamburger-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+    
+    <!-- Mobile Navigation -->
+    
+    <!-- Navigation Overlay -->
+    <div class="nav-overlay"></div>
+</header>
+
+    <main class="confirmation-main">
+        <div class="container">
+            <div class="confirmation-container">
+                <!-- Confirmation Header -->
+                <div class="confirmation-header">
+                    <div class="confirmation-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h1>Thank You For Your Order!</h1>
+                    <p class="order-number">Order #SHK-2023-456789</p>
+                    <p class="confirmation-message">
+                        Your order has been received and is being processed. You'll receive a confirmation email shortly.
+                    </p>
+                </div>
+
+                <!-- Order Summary -->
+                <div class="order-summary">
+                    <h2 class="summary-title">Order Summary</h2>
+                    
+                    <div class="summary-grid">
+                        <!-- Order Details -->
+                        <div class="summary-section order-details">
+                            <h3>Order Details</h3>
+                            <div class="detail-row">
+                                <span>Order Number:</span>
+                                <span>SHK-2023-456789</span>
+                            </div>
+                            <div class="detail-row">
+                                <span>Date:</span>
+                                <span id="order-date">November 15, 2023</span>
+                            </div>
+                            <div class="detail-row">
+                                <span>Total:</span>
+                                <span class="order-total">$583.18</span>
+                            </div>
+                            <div class="detail-row">
+                                <span>Payment Method:</span>
+                                <span>Visa ending in 4242</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Shipping Address -->
+                        <div class="summary-section shipping-address">
+                            <h3>Shipping Address</h3>
+                            <address>
+                                <p>Ahmed Al-Farsi</p>
+                                <p>123 Luxury Tower</p>
+                                <p>Dubai Marina</p>
+                                <p>Dubai, UAE</p>
+                                <p>+971 50 123 4567</p>
+                            </address>
+                        </div>
+                        
+                        <!-- Delivery Method -->
+                        <div class="summary-section delivery-method">
+                            <h3>Delivery Method</h3>
+                            <div class="method-info">
+                                <i class="fas fa-truck"></i>
+                                <div>
+                                    <p>Standard Shipping</p>
+                                    <p class="delivery-time">Estimated delivery: Nov 20 - Nov 22, 2023</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Items -->
+                <div class="order-items">
+                    <h2 class="items-title">Your Items</h2>
+                    
+                    <div class="items-list">
+                        <!-- Item 1 -->
+                        <div class="order-item">
+                            <div class="item-image">
+                                <img src="assets/images/products/watch-1.jpg" alt="Royal Chrono Watch" loading="lazy">
+                            </div>
+                            <div class="item-details">
+                                <h3 class="item-title">Royal Chrono Watch</h3>
+                                <p class="item-variant">Color: Gold | Size: Medium</p>
+                                <p class="item-sku">SKU: RCW-2023-GLD</p>
+                            </div>
+                            <div class="item-quantity">
+                                <span>Qty: 1</span>
+                            </div>
+                            <div class="item-price">
+                                <span>$349.99</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Item 2 -->
+                        <div class="order-item">
+                            <div class="item-image">
+                                <img src="assets/images/products/shoes-1.jpg" alt="Leather Oxford Shoes" loading="lazy">
+                            </div>
+                            <div class="item-details">
+                                <h3 class="item-title">Leather Oxford Shoes</h3>
+                                <p class="item-variant">Color: Brown | Size: 10</p>
+                                <p class="item-sku">SKU: LOX-2023-BRN</p>
+                            </div>
+                            <div class="item-quantity">
+                                <span>Qty: 1</span>
+                            </div>
+                            <div class="item-price">
+                                <span>$189.99</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Order Totals -->
+                <div class="order-totals">
+                    <div class="totals-row">
+                        <span>Subtotal</span>
+                        <span>$539.98</span>
+                    </div>
+                    <div class="totals-row">
+                        <span>Shipping</span>
+                        <span>Free</span>
+                    </div>
+                    <div class="totals-row">
+                        <span>Tax</span>
+                        <span>$43.20</span>
+                    </div>
+                    <div class="totals-row grand-total">
+                        <span>Total</span>
+                        <span>$583.18</span>
+                    </div>
+                </div>
+
+                <!-- Customer Support -->
+                <div class="customer-support">
+                    <h2>Need Help?</h2>
+                    <p>If you have any questions about your order, please contact our customer support team.</p>
+                    <div class="support-options">
+                        <div class="support-option">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h3>Call Us</h3>
+                                <p>+971 4 123 4567</p>
+                                <p class="support-hours">Mon-Fri: 8AM - 8PM GST</p>
+                            </div>
+                        </div>
+                        <div class="support-option">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email Us</h3>
+                                <p>support@sheikhsstore.com</p>
+                                <p class="support-hours">Typically responds within 24 hours</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Continue Shopping -->
+                <div class="continue-shopping">
+                    <a href="shop.html" class="btn btn-primary">
+                        <i class="fas fa-arrow-left"></i> Continue Shopping
+                    </a>
+                    <a href="order-tracking.html" class="btn btn-outline">
+                        Track Your Order
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (Same as index.html) -->
+    <!-- Add this after the Newsletter section -->
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <!-- Column 1: About -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.png" alt="SHEIKH'S STORE" loading="lazy">
+                    <span>SHEIKH'S STORE</span>
+                </div>
+                <p class="footer-about">
+                    Luxury fashion destination offering premium watches, apparel, and accessories for the modern connoisseur.
+                </p>
+                <div class="payment-methods">
+                    <img src="assets/images/payments/visa.svg" alt="Visa" loading="lazy">
+                    <img src="assets/images/payments/mastercard.svg" alt="Mastercard" loading="lazy">
+                    <img src="assets/images/payments/paypal.svg" alt="PayPal" loading="lazy">
+                    <img src="assets/images/payments/apple-pay.svg" alt="Apple Pay" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Customer Service -->
+            <div class="footer-col">
+                <h3 class="footer-title">Customer Service</h3>
+                <ul class="footer-links">
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="shipping.html">Shipping Policy</a></li>
+                    <li><a href="returns.html">Returns & Exchanges</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="size-guide.html">Size Guide</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact Info -->
+            <div class="footer-col">
+                <h3 class="footer-title">Contact Us</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Luxury Avenue, Dubai, UAE</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+971501234567">+971 50 123 4567</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@sheikhsstore.com">info@sheikhsstore.com</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Fri: 9AM - 8PM<br>Sat-Sun: 10AM - 6PM</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                &copy; 2023 SHEIKH'S STORE. All rights reserved.
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+    <!-- Scripts -->
+    <script src="js/confirmation.js"></script>
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Tracking | SHEIKH'S STORE</title>
+    <meta name="description" content="Track your SHEIKH'S STORE order status">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/logo.png" type="image/png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+    <div class="container">
+        <div class="header-inner">
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="SHEIKH'S STORE Logo">
+                <span>SHEIKH'S STORE</span>
+            </a>
+            
+            <!-- Main Navigation -->
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="shop.html" class="nav-link">Shop</a></li>
+                    <li><a href="categories.html" class="nav-link">Categories</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Header Icons -->
+            <div class="header-icons">
+                <a href="wishlist.html" class="icon-link" aria-label="Wishlist">
+                    <i class="far fa-heart"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <a href="cart.html" class="icon-link" aria-label="Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="icon-badge">0</span>
+                </a>
+                <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+        <!-- Mobile Navigation Toggle -->
+        <div class="hamburger-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </div>
+    
+    <!-- Mobile Navigation -->
+    
+    <!-- Navigation Overlay -->
+    <div class="nav-overlay"></div>
+</header>
+
+    <!-- Tracking Hero Section -->
+    <section class="tracking-hero">
+        <div class="container">
+            <h1 class="hero-title">Order Tracking</h1>
+            <p class="hero-subtitle">Check your order status in real-time</p>
+        </div>
+    </section>
+
+    <!-- Tracking Content -->
+    <main class="tracking-content">
+        <div class="container">
+            <!-- Order Lookup Form -->
+            <div class="tracking-form-container">
+                <div class="tracking-form-card">
+                    <h2>Find Your Order</h2>
+                    <p>Enter your order details to track your shipment</p>
+                    
+                    <form class="tracking-form" id="tracking-form">
+                        <div class="form-group">
+                            <label for="order-number">Order Number</label>
+                            <input type="text" id="order-number" placeholder="e.g. SHK12345678" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="your@email.com" required>
+                        </div>
+                        <button type="submit" class="btn-track-order">Track Order</button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Order Tracking Results (hidden by default) -->
+            <div class="tracking-results" id="tracking-results" style="display: none;">
+                <div class="order-summary">
+                    <div class="order-header">
+                        <h3>Order #<span id="display-order-number">SHK12345678</span></h3>
+                        <div class="order-status-badge" id="order-status-badge">Processing</div>
+                    </div>
+                    
+                    <div class="order-details-grid">
+                        <div class="order-detail">
+                            <span class="detail-label">Order Date</span>
+                            <span class="detail-value" id="order-date">October 15, 2023</span>
+                        </div>
+                        <div class="order-detail">
+                            <span class="detail-label">Estimated Delivery</span>
+                            <span class="detail-value" id="delivery-date">October 22, 2023</span>
+                        </div>
+                        <div class="order-detail">
+                            <span class="detail-label">Shipping Method</span>
+                            <span class="detail-value" id="shipping-method">Express Shipping</span>
+                        </div>
+                        <div class="order-detail">
+                            <span class="detail-label">Carrier</span>
+                            <span class="detail-value" id="carrier">DHL Express</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Shipping Progress Visualization -->
+                <div class="shipping-progress">
+                    <h3>Shipping Progress</h3>
+                    <div class="progress-tracker">
+                        <div class="progress-step completed" data-step="1">
+                            <div class="step-icon">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                            <div class="step-label">Order Placed</div>
+                            <div class="step-date">Oct 15</div>
+                        </div>
+                        <div class="progress-step completed" data-step="2">
+                            <div class="step-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="step-label">Order Confirmed</div>
+                            <div class="step-date">Oct 16</div>
+                        </div>
+                        <div class="progress-step completed" data-step="3">
+                            <div class="step-icon">
+                                <i class="fas fa-box"></i>
+                            </div>
+                            <div class="step-label">Processing</div>
+                            <div class="step-date">Oct 17</div>
+                        </div>
+                        <div class="progress-step active" data-step="4">
+                            <div class="step-icon">
+                                <i class="fas fa-shipping-fast"></i>
+                            </div>
+                            <div class="step-label">Shipped</div>
+                            <div class="step-date">Oct 18</div>
+                        </div>
+                        <div class="progress-step" data-step="5">
+                            <div class="step-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <div class="step-label">Delivered</div>
+                            <div class="step-date">Est. Oct 22</div>
+                        </div>
+                        <div class="progress-line">
+                            <div class="progress-fill" style="width: 75%;"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Order Items -->
+                <div class="order-items">
+                    <h3>Order Items</h3>
+                    <div class="items-list">
+                        <!-- Item 1 -->
+                        <div class="order-item">
+                            <div class="item-image">
+                                <img src="assets/images/products/shoe1.jpg" alt="Premium Running Shoes">
+                            </div>
+                            <div class="item-details">
+                                <h4>Premium Running Shoes</h4>
+                                <div class="item-price">$129.99</div>
+                                <div class="item-quantity">Qty: 1</div>
+                            </div>
+                            <div class="item-status">
+                                <span class="status-badge shipped">Shipped</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Item 2 -->
+                        <div class="order-item">
+                            <div class="item-image">
+                                <img src="assets/images/products/watch1.jpg" alt="Luxury Chronograph Watch">
+                            </div>
+                            <div class="item-details">
+                                <h4>Luxury Chronograph Watch</h4>
+                                <div class="item-price">$349.99</div>
+                                <div class="item-quantity">Qty: 1</div>
+                            </div>
+                            <div class="item-status">
+                                <span class="status-badge processing">Processing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Shipping Information -->
+                <div class="shipping-info-grid">
+                    <div class="shipping-address">
+                        <h3>Shipping Address</h3>
+                        <address>
+                            <p id="shipping-name">John Doe</p>
+                            <p id="shipping-street">123 Main Street</p>
+                            <p id="shipping-city">New York, NY 10001</p>
+                            <p id="shipping-country">United States</p>
+                            <p id="shipping-phone">Phone: (123) 456-7890</p>
+                        </address>
+                    </div>
+                    
+                    <div class="tracking-actions">
+                        <h3>Tracking Actions</h3>
+                        <div class="action-buttons">
+                            <button class="btn-action contact-support">
+                                <i class="fas fa-headset"></i> Contact Support
+                            </button>
+                            <button class="btn-action request-return">
+                                <i class="fas fa-exchange-alt"></i> Request Return
+                            </button>
+                            <button class="btn-action download-invoice">
+                                <i class="fas fa-file-invoice"></i> Download Invoice
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- No Results State (hidden by default) -->
+            <div class="no-results" id="no-results" style="display: none;">
+                <div class="no-results-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3>Order Not Found</h3>
+                <p>We couldn't find an order with those details. Please check your information and try again.</p>
+                <button class="btn-try-again" id="try-again">Try Again</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <!-- Add this after the Newsletter section -->
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <!-- Column 1: About -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="assets/images/logo.png" alt="SHEIKH'S STORE" loading="lazy">
+                    <span>SHEIKH'S STORE</span>
+                </div>
+                <p class="footer-about">
+                    Luxury fashion destination offering premium watches, apparel, and accessories for the modern connoisseur.
+                </p>
+                <div class="payment-methods">
+                    <img src="assets/images/payments/visa.svg" alt="Visa" loading="lazy">
+                    <img src="assets/images/payments/mastercard.svg" alt="Mastercard" loading="lazy">
+                    <img src="assets/images/payments/paypal.svg" alt="PayPal" loading="lazy">
+                    <img src="assets/images/payments/apple-pay.svg" alt="Apple Pay" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h3 class="footer-title">Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Customer Service -->
+            <div class="footer-col">
+                <h3 class="footer-title">Customer Service</h3>
+                <ul class="footer-links">
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="shipping.html">Shipping Policy</a></li>
+                    <li><a href="returns.html">Returns & Exchanges</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="size-guide.html">Size Guide</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact Info -->
+            <div class="footer-col">
+                <h3 class="footer-title">Contact Us</h3>
+                <ul class="footer-contact">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Luxury Avenue, Dubai, UAE</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <a href="tel:+971501234567">+971 50 123 4567</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:info@sheikhsstore.com">info@sheikhsstore.com</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-clock"></i>
+                        <span>Mon-Fri: 9AM - 8PM<br>Sat-Sun: 10AM - 6PM</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="copyright">
+                &copy; 2023 SHEIKH'S STORE. All rights reserved.
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/tracking.js"></script>
+</body>
+</html>
